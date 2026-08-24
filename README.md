@@ -8,13 +8,14 @@ content type, content length, and an upload-only bearer token.
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/nachoal/rasterbeam-share-gateway)
 
-1. In Rasterbeam, open Settings, select Sharing, and select Generate Token.
-2. Select the deploy button above, or open Deploy a private Cloudflare gateway
-   in Rasterbeam.
-3. Paste the copied value into the UPLOAD_TOKEN secret field.
-4. Complete the Cloudflare deployment. The R2 bucket is created and bound in
+1. In Rasterbeam, open Settings, select Sharing, and select Start Cloudflare
+   Setup. Rasterbeam saves the private upload token and copies it.
+2. In Cloudflare, paste that exact value into the UPLOAD_TOKEN secret field. Do
+   not create a different value.
+3. Complete the Cloudflare deployment. The R2 bucket is created and bound in
    your Cloudflare account.
-5. Copy the Worker URL into Rasterbeam and select Test and Connect.
+4. Copy the Worker URL that ends in workers.dev.
+5. Return to Rasterbeam. Paste the Worker URL and select Test and Connect.
 
 For a command-line deployment:
 

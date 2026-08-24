@@ -15,7 +15,7 @@
   "cloudflare": {
     "bindings": {
       "UPLOAD_TOKEN": {
-        "description": "A private random token. Generate it in Rasterbeam Settings and paste it here."
+        "description": "In Rasterbeam, open Settings > Sharing and select Start Cloudflare Setup. Rasterbeam saves and copies this private token. Paste that exact value here. Do not create a different value."
       },
       "BUCKET": {
         "description": "A private R2 bucket that stores only the media you share."
