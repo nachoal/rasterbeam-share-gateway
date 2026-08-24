@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "rasterbeam-share",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-23",
+  "vars": {
+    "MAX_SINGLE_PUT_BYTES": "67108864",
+    "PART_SIZE_BYTES": "33554432"
+  },
+  "secrets": {
+    "required": ["UPLOAD_TOKEN"]
+  },
+  "r2_buckets": [
+    {
+      "binding": "BUCKET"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "rasterbeam-share-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "repository": "github:nachoal/rasterbeam-share-gateway",
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.125.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "UPLOAD_TOKEN": {
+        "description": "A private random token. Generate it in Rasterbeam Settings and paste it here."
+      },
+      "BUCKET": {
+        "description": "A private R2 bucket that stores only the media you share."
+      }
+    }
+  }
+}
